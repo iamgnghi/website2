@@ -1,0 +1,67 @@
+/* main.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+  color: #222;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.main-title {
+  color: #2e8b57; /* xanh lá/sea green */
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.form label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px;
+  margin-top: 6px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* nút màu xám như bạn yêu cầu */
+.btn-gray {
+  background-color: #9e9e9e; /* xám */
+  color: #fff;
+}
+
+.btn-gray:hover {
+  background-color: #7f7f7f;
+}
+
+/* phần hiển thị thông tin */
+.info p {
+  margin: 6px 0;
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #333;
+}
